@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="550" height="160" viewBox="0 0 550 160">
+  <style>
+    text { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "DejaVu Sans Mono", monospace; font-size: 16px; fill: #e6edf3; white-space: pre; }
+    line.r { stroke: #e6edf3; stroke-width: 1.5; }
+  </style>
+  <text x="10" y="45" textLength="530" lengthAdjust="spacingAndGlyphs"> ▗▄▖ ▗▄▄▄▖    ▗▄▄▄▖ ▗▄▖ ▗▄▄▖     ▗▖ ▗▖ ▗▄▖ ▗▄▄▖ ▗▖ ▗▖</text>
+  <text x="10" y="65" textLength="530" lengthAdjust="spacingAndGlyphs">▐▌ ▐▌  █      ▐▌   ▐▌ ▐▌▐▌ ▐▌    ▐▌ ▐▌▐▌ ▐▌▐▌ ▐▌▐▌▗▞▘</text>
+  <text x="10" y="85" textLength="530" lengthAdjust="spacingAndGlyphs">▐▛▀▜▌  █      ▐▛▀▀▘▐▌ ▐▌▐▛▀▚▖    ▐▌ ▐▌▐▌ ▐▌▐▛▀▚▖▐▛▚▖ </text>
+  <text x="10" y="105" textLength="530" lengthAdjust="spacingAndGlyphs">▐▌ ▐▌▗▄█▄▖    ▐▌   ▝▚▄▞▘▐▌ ▐▌    ▐▙█▟▌▝▚▄▞▘▐▌ ▐▌▐▌ ▐▌</text>
+  <line class="r" x1="10" y1="18" x2="540" y2="18"/>
+  <line class="r" x1="10" y1="140" x2="190" y2="140"/>
+  <line class="r" x1="360" y1="140" x2="540" y2="140"/>
+  <text x="275" y="145" text-anchor="middle" letter-spacing="7">M4N1FEST0</text>
+</svg>
