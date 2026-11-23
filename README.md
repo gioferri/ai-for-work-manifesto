@@ -1,8 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <img src="banner-light.svg" alt="AI for Work Manifesto">
-  </picture>
+  <img src="banner-light.svg#gh-light-mode-only" alt="AI for Work Manifesto">
+  <img src="banner-dark.svg#gh-dark-mode-only" alt="AI for Work Manifesto">
 </p>
 
 <div align="center">
