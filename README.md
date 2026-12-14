@@ -43,6 +43,7 @@ That's why it's time to set some ground rules for using it in the most professio
 1. **You own what you commit:** As the engineer using and supervising AI, you are responsible for every line that goes into the codebase.
 2. **Learn, don't just apply:** AI can solve problems in ways that might never have crossed your mind. Understand those solutions, make them yours and learn from them. Apply them blindly, and you're the one accountable for the mistake.
 3. **Be ready for questions:** If you are presenting ideas suggested by AI and you are unsure, run them by a peer engineer to catch mistaken assumptions. We're here to help each other navigate these times.
+4. **Enhance your communication, not your ego:** AI can help you present ideas in a clear and efficient way. Don't use it to inflate empty sentences just to sound like the smartest person in the room.
 
 In flowchart form:
 
